@@ -1,0 +1,35 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: update-profile
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generar terminal
+        run: python3 scripts/Terminal.py
+        env:
+          STATS_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+      - name: Generar estadísticas
+        run: python3 scripts/Stats.py
+        env:
+          STATS_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A .
+          if git commit -m "generated"; then
+            git pull --rebase
+            git push
+          fi

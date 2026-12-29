@@ -1,8 +1,8 @@
 # 👋 Hi ! I'm Álvaro !
 
-<p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXF5azB2Z2VpdWw2ODVjdmZlemkzb2h6dnFlNWlkMDFmc21rYmU2MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dDwicM3uFUqfC/giphy.gif">
-</p>
+<div align="center">
+<img src="assets/terminal.svg?v=2026-12-29" alt="Terminal" width="760">
+</div>
 
 ## About Me
 Currently pursuing an Advanced Technical Degree ( HND-equivalent ) in Multiplatform Application Development ( DAM ) in Spain.
@@ -12,6 +12,11 @@ Currently pursuing an Advanced Technical Degree ( HND-equivalent ) in Multiplatf
 
  
  ![Static Badge](https://img.shields.io/badge/GNU%20Bash-black?logo=GNU%20Bash&logoColor=white&labelColor=121011) ![Static Badge](https://img.shields.io/badge/HTML5-black?logo=HTML5&logoColor=orange&labelColor=121011) ![Static Badge](https://img.shields.io/badge/CSS-black?logo=CSS&logoColor=yellow&labelColor=121011)
+
+## Stack
+<!-- stack:start -->
+<img alt="Java" src="https://img.shields.io/badge/Java-33.1%25-cc1515?style=flat&logo=openjdk&logoColor=white"> <img alt="HTML" src="https://img.shields.io/badge/HTML-26.0%25-28293E?style=flat&logo=html5&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-10.6%25-00758f?style=flat"> <img alt="Python" src="https://img.shields.io/badge/Python-10.5%25-3572A5?style=flat&logo=python&logoColor=white"> <img alt="Shell" src="https://img.shields.io/badge/Shell-5.3%25-89e051?style=flat&logo=gnubash&logoColor=black"> <img alt="Pascal" src="https://img.shields.io/badge/Pascal-5.1%25-1d4ed8?style=flat"> <img alt="Batchfile" src="https://img.shields.io/badge/Batchfile-5.1%25-8b949e?style=flat"> <img alt="CSS" src="https://img.shields.io/badge/CSS-2.2%25-096C58?style=flat&logo=css&logoColor=white">
+<!-- stack:end -->
 
 ## Tech Setup
 **Operating Systems :**
@@ -23,10 +28,8 @@ Currently pursuing an Advanced Technical Degree ( HND-equivalent ) in Multiplatf
 ![Static Badge](https://img.shields.io/badge/Intellij%20IDEA-e94659?logo=Intellij%20IDEA&logoColor=White&labelColor=121011)
 ![Static Badge](https://img.shields.io/badge/VS%20Code-blue)
 
-<!-- ## My top 5 languages
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=artagren&layout=compact&langs_count=5)](https://github.com/stats-organization/github-stats-extended)
--->
-
 
 ## My Github Stats
-![](./profile-3d-contrib/profile-gitblock.svg)
+<div align="center">
+<img src="assets/stats.svg?v=2026-12-29" alt="Mis estadísticas" width="760">
+</div>
