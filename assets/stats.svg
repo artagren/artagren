@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230">
 <defs><clipPath id="bar"><rect x="28" y="118" width="704" height="14" rx="7"/></clipPath></defs>
 <rect x="1" y="1" width="758" height="228" rx="14" fill="#0d1117" stroke="#30363d"/>
-<text x="28" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" fill="#e6edf3" >12</text>
+<text x="28" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" fill="#e6edf3" >11</text>
 <text x="28" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e" >repositorios</text>
-<text x="171" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" fill="#e6edf3" >10</text>
+<text x="171" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" fill="#e6edf3" >9</text>
 <text x="171" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e" >privados</text>
 <text x="314" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" fill="#e6edf3" >0</text>
 <text x="314" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e" >forks</text>
@@ -11,26 +11,26 @@
 <text x="457" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e" >estrellas</text>
 <text x="600" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="38" fill="#e6edf3" >8</text>
 <text x="600" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b949e" >seguidores</text>
-<rect x="28.0" y="118" width="224.6" height="14" fill="#cc1515" clip-path="url(#bar)"/>
+<rect x="28.0" y="118" width="233.4" height="14" fill="#cc1515" clip-path="url(#bar)"/>
 <circle cx="34" cy="161" r="6" fill="#cc1515"/>
-<text x="46" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Java 31.9%</text>
-<rect x="252.6" y="118" width="176.6" height="14" fill="#28293E" clip-path="url(#bar)"/>
+<text x="46" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Java 33.2%</text>
+<rect x="261.4" y="118" width="183.5" height="14" fill="#28293E" clip-path="url(#bar)"/>
 <circle cx="212" cy="161" r="6" fill="#28293E"/>
-<text x="224" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >HTML 25.1%</text>
-<rect x="429.2" y="118" width="97.2" height="14" fill="#3572A5" clip-path="url(#bar)"/>
-<circle cx="390" cy="161" r="6" fill="#3572A5"/>
-<text x="402" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Python 13.8%</text>
-<rect x="526.5" y="118" width="72.0" height="14" fill="#00758f" clip-path="url(#bar)"/>
-<circle cx="568" cy="161" r="6" fill="#00758f"/>
-<text x="580" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >SQL 10.2%</text>
-<rect x="598.5" y="118" width="36.0" height="14" fill="#89e051" clip-path="url(#bar)"/>
+<text x="224" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >HTML 26.1%</text>
+<rect x="444.9" y="118" width="74.8" height="14" fill="#00758f" clip-path="url(#bar)"/>
+<circle cx="390" cy="161" r="6" fill="#00758f"/>
+<text x="402" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >SQL 10.6%</text>
+<rect x="519.8" y="118" width="73.5" height="14" fill="#3572A5" clip-path="url(#bar)"/>
+<circle cx="568" cy="161" r="6" fill="#3572A5"/>
+<text x="580" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Python 10.4%</text>
+<rect x="593.2" y="118" width="37.4" height="14" fill="#89e051" clip-path="url(#bar)"/>
 <circle cx="34" cy="187" r="6" fill="#89e051"/>
-<text x="46" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Shell 5.1%</text>
-<rect x="634.4" y="118" width="34.9" height="14" fill="#1d4ed8" clip-path="url(#bar)"/>
+<text x="46" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Shell 5.3%</text>
+<rect x="630.6" y="118" width="36.2" height="14" fill="#1d4ed8" clip-path="url(#bar)"/>
 <circle cx="212" cy="187" r="6" fill="#1d4ed8"/>
-<text x="224" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Pascal 5.0%</text>
-<rect x="669.3" y="118" width="62.7" height="14" fill="#8b949e" clip-path="url(#bar)"/>
+<text x="224" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Pascal 5.1%</text>
+<rect x="666.9" y="118" width="65.1" height="14" fill="#8b949e" clip-path="url(#bar)"/>
 <circle cx="390" cy="187" r="6" fill="#8b949e"/>
-<text x="402" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Other 8.9%</text>
-<text x="28" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e7681" >repositorios públicos y privados · actualizado 2026-12-29</text>
+<text x="402" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#c9d1d9" >Other 9.3%</text>
+<text x="28" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e7681" >repositorios públicos y privados · actualizado 2026-12-30</text>
 </svg>
