@@ -1,7 +1,7 @@
 # 👋 Hi ! I'm Álvaro !
 
 <div align="center">
-<img src="assets/terminal.svg?v=2026-12-30" alt="Terminal" width="760">
+<img src="assets/terminal.svg?v=2026-12-31" alt="Terminal" width="760">
 </div>
 
 ## About Me
@@ -31,5 +31,5 @@ Currently pursuing an Advanced Technical Degree ( HND-equivalent ) in Multiplatf
 
 ## My Github Stats
 <div align="center">
-<img src="assets/stats.svg?v=2026-12-30" alt="Mis estadísticas" width="760">
+<img src="assets/stats.svg?v=2026-12-31" alt="Mis estadísticas" width="760">
 </div>
