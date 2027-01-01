@@ -1,7 +1,7 @@
 # 👋 Hi ! I'm Álvaro !
 
 <div align="center">
-<img src="assets/terminal.svg?v=2026-12-31" alt="Terminal" width="760">
+<img src="assets/terminal.svg?v=2027-01-01" alt="Terminal" width="760">
 </div>
 
 ## About Me
@@ -15,7 +15,7 @@ Currently pursuing an Advanced Technical Degree ( HND-equivalent ) in Multiplatf
 
 ## Stack
 <!-- stack:start -->
-<img alt="Java" src="https://img.shields.io/badge/Java-33.2%25-cc1515?style=flat&logo=openjdk&logoColor=white"> <img alt="HTML" src="https://img.shields.io/badge/HTML-26.1%25-28293E?style=flat&logo=html5&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-10.6%25-00758f?style=flat"> <img alt="Python" src="https://img.shields.io/badge/Python-10.4%25-3572A5?style=flat&logo=python&logoColor=white"> <img alt="Shell" src="https://img.shields.io/badge/Shell-5.3%25-89e051?style=flat&logo=gnubash&logoColor=black"> <img alt="Pascal" src="https://img.shields.io/badge/Pascal-5.1%25-1d4ed8?style=flat"> <img alt="Batchfile" src="https://img.shields.io/badge/Batchfile-5.1%25-3f4f3c?style=flat"> <img alt="CSS" src="https://img.shields.io/badge/CSS-2.2%25-096C58?style=flat&logo=css&logoColor=white">
+<img alt="HTML" src="https://img.shields.io/badge/HTML-26.8%25-28293E?style=flat&logo=html5&logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-22.2%25-cc1515?style=flat&logo=openjdk&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-13.3%25-f1e05a?style=flat&logo=javascript&logoColor=black"> <img alt="CSS" src="https://img.shields.io/badge/CSS-12.1%25-096C58?style=flat&logo=css&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-7.1%25-00758f?style=flat"> <img alt="Python" src="https://img.shields.io/badge/Python-6.9%25-3572A5?style=flat&logo=python&logoColor=white"> <img alt="Shell" src="https://img.shields.io/badge/Shell-3.5%25-89e051?style=flat&logo=gnubash&logoColor=black"> <img alt="Pascal" src="https://img.shields.io/badge/Pascal-3.4%25-1d4ed8?style=flat">
 <!-- stack:end -->
 
 ## Tech Setup
@@ -31,5 +31,5 @@ Currently pursuing an Advanced Technical Degree ( HND-equivalent ) in Multiplatf
 
 ## My Github Stats
 <div align="center">
-<img src="assets/stats.svg?v=2026-12-31" alt="Mis estadísticas" width="760">
+<img src="assets/stats.svg?v=2027-01-01" alt="Mis estadísticas" width="760">
 </div>
